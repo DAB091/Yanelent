@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Óptica Yanelent — Catálogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <div class="logo-emblem">
+          <svg viewBox="0 0 44 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="12" cy="14" rx="10" ry="10" stroke="currentColor" stroke-width="2.2"/>
+            <ellipse cx="32" cy="14" rx="10" ry="10" stroke="currentColor" stroke-width="2.2"/>
+            <line x1="22" y1="14" x2="22" y2="14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M1 14 Q2 14 2 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M42 14 Q43 14 43 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M2 14 H2" stroke="currentColor" stroke-width="2.2"/>
+            <line x1="1" y1="14" x2="2" y2="14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="42" y1="14" x2="43" y2="14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="22" y1="10" x2="22" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-wordmark">
+          <span class="logo-name">Yanelent</span>
+          <span class="logo-sub">ÓPTICA</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="#hero" class="nav-link">Inicio</a>
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#contacto" class="nav-link nav-cta">Turnos</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero" class="mobile-link">Inicio</a>
+      <a href="#catalogo" class="mobile-link">Catálogo</a>
+      <a href="#nosotros" class="mobile-link">Nosotros</a>
+      <a href="#contacto" class="mobile-link">Contacto & Turnos</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-dot"></span>
+        NUEVAS COLECCIONES 2025
+      </div>
+      <h1 class="hero-title">
+        Tu estilo,<br/>
+        <em>tu mirada</em><br/>
+        perfecta.
+      </h1>
+      <p class="hero-desc">
+        Descubrí armazones exclusivos seleccionados para cada personalidad.<br/>
+        <strong>Hasta 30% OFF</strong> en modelos seleccionados.
+      </p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+        <a href="#contacto" class="btn-ghost">Pedir Turno</a>
+      </div>
+    </div>
+    <div class="hero-promo-badge">
+      <div class="badge-ring">
+        <div class="badge-inner">
+          <span class="badge-pct">30%</span>
+          <span class="badge-off">OFF</span>
+          <span class="badge-detail">seleccionados</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#f4f8fd"/></svg>
+    </div>
+  </section>
+
+  <!-- ===== CATALOG ===== -->
+  <section class="catalog" id="catalogo">
+    <div class="container">
+      <div class="catalog-header">
+        <div>
+          <h2 class="section-title">Nuestro Catálogo</h2>
+          <p class="section-sub">Encontrá el armazón ideal para vos</p>
+        </div>
+      </div>
+
+      <!-- FILTERS -->
+      <div class="filters-bar">
+
+        <!-- Search -->
+        <div class="filter-search">
+          <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="searchInput" class="search-input" placeholder="Buscar modelo o marca…" />
+          <button class="search-clear" id="searchClear" style="display:none;" aria-label="Limpiar búsqueda">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+
+        <!-- Category chips -->
+        <div class="filter-block">
+          <p class="filter-title">Categoría</p>
+          <div class="chip-group" id="categoryChips">
+            <button class="chip active" data-cat="all">Todos</button>
+            <button class="chip" data-cat="opticos">Ópticos</button>
+            <button class="chip" data-cat="sol">Sol</button>
+            <button class="chip" data-cat="ninos">Niños</button>
+            <button class="chip" data-cat="deportivos">Deportivos</button>
+          </div>
+        </div>
+
+        <!-- Gender chips -->
+        <div class="filter-block">
+          <p class="filter-title">Género</p>
+          <div class="chip-group" id="genderChips">
+            <button class="chip active" data-gen="all">Todos</button>
+            <button class="chip" data-gen="mujer">Mujer</button>
+            <button class="chip" data-gen="hombre">Hombre</button>
+            <button class="chip" data-gen="unisex">Unisex</button>
+          </div>
+        </div>
+
+        <!-- Price range -->
+        <div class="filter-block filter-price">
+          <p class="filter-title">Precio <span class="price-display" id="priceDisplay">$0 – $80.000</span></p>
+          <div class="range-wrap">
+            <input type="range" class="range-slider" id="priceMin" min="0" max="80000" value="0" step="1000"/>
+            <input type="range" class="range-slider" id="priceMax" min="0" max="80000" value="80000" step="1000"/>
+            <div class="range-track">
+              <div class="range-fill" id="rangeFill"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sort -->
+        <div class="filter-block filter-sort">
+          <p class="filter-title">Ordenar</p>
+          <select class="sort-select" id="sortSelect">
+            <option value="default">Destacados</option>
+            <option value="price-asc">Precio: menor a mayor</option>
+            <option value="price-desc">Precio: mayor a menor</option>
+            <option value="name-asc">Nombre A–Z</option>
+            <option value="discount">Con descuento</option>
+          </select>
+        </div>
+
+      </div><!-- /filters-bar -->
+
+      <!-- Results bar -->
+      <div class="results-bar">
+        <span class="results-count" id="resultsCount">Cargando…</span>
+        <button class="clear-all" id="clearAll">Limpiar filtros</button>
+      </div>
+
+      <!-- Product grid -->
+      <div class="products-grid" id="productsGrid"></div>
+
+      <!-- Empty state -->
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="32" cy="32" r="26"/>
+            <ellipse cx="20" cy="32" rx="8" ry="6"/>
+            <ellipse cx="44" cy="32" rx="8" ry="6"/>
+            <line x1="28" y1="32" x2="36" y2="32"/>
+            <line x1="6" y1="32" x2="12" y2="32"/>
+            <line x1="52" y1="32" x2="58" y2="32"/>
+          </svg>
+        </div>
+        <h3>Sin resultados</h3>
+        <p>No encontramos productos con esos filtros.<br/>Intentá con una búsqueda diferente.</p>
+        <button class="btn-primary" onclick="document.getElementById('clearAll').click()">Limpiar filtros</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="nosotros">
+    <div class="container about-grid">
+      <div class="about-text">
+        <div class="hero-tag">
+          <span class="tag-dot"></span>
+          QUIÉNES SOMOS
+        </div>
+        <h2 class="about-title">Cuidamos tu visión<br/><em>desde el primer día</em></h2>
+        <p class="about-desc">
+          En Óptica Yanelent combinamos tecnología de vanguardia con una atención personalizada y cálida. 
+          Nuestro equipo está capacitado para ayudarte a encontrar la solución perfecta para tu vista y tu estilo.
+        </p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num">+3.000</span>
+            <span class="stat-lbl">Clientes felices</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">+200</span>
+            <span class="stat-lbl">Modelos</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">10+</span>
+            <span class="stat-lbl">Años de experiencia</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-cards">
+        <div class="about-card card-a">
+          <div class="acard-ico">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="16" cy="16" r="13"/><circle cx="16" cy="16" r="6"/><line x1="3" y1="16" x2="10" y2="16"/><line x1="22" y1="16" x2="29" y2="16"/></svg>
+          </div>
+          <h4>Examen visual</h4>
+          <p>Diagnóstico completo con equipamiento de última generación.</p>
+        </div>
+        <div class="about-card card-b">
+          <div class="acard-ico">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="24" height="12" rx="6"/><circle cx="11" cy="16" r="3"/><circle cx="21" cy="16" r="3"/><line x1="14" y1="16" x2="18" y2="16"/></svg>
+          </div>
+          <h4>Probá tu armazón</h4>
+          <p>Más de 200 modelos para encontrar el que mejor te queda.</p>
+        </div>
+        <div class="about-card card-c">
+          <div class="acard-ico">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 3l2.8 5.7 6.3.9-4.55 4.44 1.07 6.27L16 17.4l-5.62 2.9 1.07-6.27L7 9.6l6.3-.9z"/></svg>
+          </div>
+          <h4>Calidad garantizada</h4>
+          <p>Lentes y armazones con garantía oficial de fábrica.</p>
+        </div>
+        <div class="about-card card-d">
+          <div class="acard-ico">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M28 10.5c0 9.5-12 17.5-12 17.5S4 20 4 10.5a9 9 0 0 1 12-8.5 9 9 0 0 1 12 8.5z"/><circle cx="16" cy="11" r="3.5"/></svg>
+          </div>
+          <h4>Atención cercana</h4>
+          <p>Te acompañamos en cada etapa de tu salud visual.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contacto">
+    <div class="contact-wave-top">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,60 C480,0 960,60 1440,0 L1440,0 L0,0 Z" fill="#f4f8fd"/></svg>
+    </div>
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <div class="hero-tag hero-tag--light">
+          <span class="tag-dot"></span>
+          CONTACTO & TURNOS
+        </div>
+        <h2 class="contact-title">Solicitá tu turno<br/>y obtené un<br/><em>descuento exclusivo</em></h2>
+        <div class="contact-list">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Calle Principal 123, Ciudad</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.19 12 19.79 19.79 0 0 1 1.1 3.42 2 2 0 0 1 3.08 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16z"/></svg>
+            <span>+54 11 1234-5678</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>@OpticaYanelent</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Lun – Sáb: 9:00 – 19:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3>Reservá tu turno</h3>
+        <p>Completá el formulario y nos ponemos en contacto a la brevedad.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" placeholder="Ej. María García" />
+          </div>
+          <div class="form-group">
+            <label>Teléfono</label>
+            <input type="tel" placeholder="+54 11 …" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="tu@email.com" />
+        </div>
+        <div class="form-group">
+          <label>¿En qué podemos ayudarte?</label>
+          <textarea placeholder="Consultá por armazones, examen visual, etc." rows="3"></textarea>
+        </div>
+        <button class="btn-primary btn-full" onclick="this.textContent='¡Enviado! Te contactaremos pronto ✓'; this.style.background='#2a7a4b'; setTimeout(()=>{this.textContent='Enviar solicitud';this.style.background='';},3000)">
+          Enviar solicitud
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo logo--white">
+        <div class="logo-emblem">
+          <svg viewBox="0 0 44 28" fill="none">
+            <ellipse cx="12" cy="14" rx="10" ry="10" stroke="currentColor" stroke-width="2.2"/>
+            <ellipse cx="32" cy="14" rx="10" ry="10" stroke="currentColor" stroke-width="2.2"/>
+            <line x1="22" y1="10" x2="22" y2="18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-wordmark">
+          <span class="logo-name">Yanelent</span>
+          <span class="logo-sub">ÓPTICA</span>
+        </div>
+      </a>
+      <p class="footer-copy">© 2025 Óptica Yanelent · Todos los derechos reservados</p>
+      <a href="https://www.opticoyanelent.com" class="footer-web">www.opticoyanelent.com</a>
+    </div>
+  </footer>
+
+  <!-- ===== PRODUCT MODAL ===== -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="catalog.js"></script>
+</body>
+</html>
